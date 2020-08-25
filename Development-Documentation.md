@@ -5,5 +5,5 @@ And know you can just import the compiled file, those the server owners are usin
 
 ***
 
-Everything goes around the class `top.nololiyt.yueyinqiu.bukkitplugins.marksapi.MarksManager`. It's a singleton class, and you can invoke its `getInstance`.
-You can view the javadoc here: [yueyinqiu.github.io/MarksAPIBukkitDoc/](//yueyinqiu.github.io/MarksAPIBukkitDoc/)
+To know more, please check out the next pages in the sidebar.  
+And you can view its javadoc here: [yueyinqiu.github.io/MarksAPIBukkitDoc/](//yueyinqiu.github.io/MarksAPIBukkitDoc/)
