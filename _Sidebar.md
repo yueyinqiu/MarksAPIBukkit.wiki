@@ -9,5 +9,4 @@ View these pages when you want to develop a plugin with this API.
 - [Package Installation](./Package-Installation)
 - [Marks Manager](./Marks-Manager)
 - [Marks Provider](./Marks-Provider)
-- [Suggestions on Related Values](./Suggestions-on-Related-Values)
 - [Plugins Using this API](./Plugins-Using-this-API)
