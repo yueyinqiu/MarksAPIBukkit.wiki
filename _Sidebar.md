@@ -3,8 +3,9 @@
 
 ## Server Owner Pages
 View these pages if you don't know how to use this plugin on your server.
+- [Plugin Installation](./Plugin-Installation)
 
-## Development Documentation Pages
+## Development Pages
 View these pages when you want to develop a plugin with this API.
 - [Package Installation](./Package-Installation)
 - [Marks Manager](./Marks-Manager)
